@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/aem-utility-artifact" mode="merge"/>
+    <filter root="/content/aem-utility-artifact" mode="merge"/>
+    <filter root="/content/dam/aem-utility-artifact" mode="merge">
+        <exclude pattern="/content/dam/aem-utility-artifact(/.*)?"/>
+        <include pattern="/content/dam/aem-utility-artifact/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/aem-utility-artifact/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/aem-utility-artifact" mode="merge"/>
+</workspaceFilter>

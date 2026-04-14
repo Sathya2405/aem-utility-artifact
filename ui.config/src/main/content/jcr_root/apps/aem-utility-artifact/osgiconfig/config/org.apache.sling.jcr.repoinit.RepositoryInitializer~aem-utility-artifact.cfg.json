@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/aem-utility-artifact",
+        "create path (nt:unstructured) /content/dam/aem-utility-artifact/jcr:content",
+        "set properties on /content/dam/aem-utility-artifact/jcr:content\n  set cq:conf{String} to /conf/aem-utility-artifact\n  set jcr:title{String} to \"AEM Utility Artifact\"\nend"
+    ]
+}
